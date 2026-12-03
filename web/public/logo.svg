@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="无尽 Wujin">
+  <defs>
+    <linearGradient id="blade" x1="256" y1="36" x2="256" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F5F3FF"/>
+      <stop offset="0.28" stop-color="#A78BFA"/>
+      <stop offset="0.68" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="guard" x1="150" y1="332" x2="362" y2="446" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="0.55" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="rotate(45 256 256)">
+  <!-- blade -->
+  <path d="M256 36 L296 128 L296 300 L256 334 L216 300 L216 128 Z" fill="url(#blade)"/>
+  <!-- fuller / center ridge -->
+  <path d="M256 94 V300" stroke="#F5F3FF" stroke-opacity="0.7" stroke-width="8" stroke-linecap="round"/>
+  <!-- crossguard -->
+  <path d="M150 332 H362" stroke="url(#guard)" stroke-width="30" stroke-linecap="round"/>
+  <!-- grip -->
+  <rect x="238" y="344" width="36" height="86" rx="12" fill="url(#guard)"/>
+  <!-- grip wraps -->
+  <path d="M244 366 H268 M244 388 H268 M244 410 H268" stroke="#0F172A" stroke-opacity="0.22" stroke-width="6" stroke-linecap="round"/>
+  <!-- pommel -->
+  <circle cx="256" cy="446" r="18" fill="url(#guard)"/>
+  <!-- guard gem -->
+  <circle cx="256" cy="332" r="9" fill="#67E8F9"/>
+  </g>
+</svg>
